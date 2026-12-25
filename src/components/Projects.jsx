@@ -88,6 +88,22 @@ const Projects = ({ isDarkMode }) => {
       thumbnail: "/assets/projects/mechmiles.png",
     },
     {
+      title: "Wedding Invit... Website",
+      status: "Live",
+      description:
+        "A single-page royal palace-themed wedding invitation website featuring cinematic animations, an interactive scratch-to-reveal date card, event itinerary, venue directions, and WhatsApp RSVP.",
+      features: [
+        "Interactive golden foil scratch card with confetti, rose petals & countdown timer",
+        "Cinematic opening intro, canvas fireworks, and background music controller",
+        "Event schedule (Sangeet, Haldi, Wedding) with wardrobe planner & Google Calendar links",
+        "Venue section with Google Maps directions and WhatsApp RSVP envelope",
+        "High-res printed card viewer and dedicated /video invitation route",
+      ],
+      tech: ["Next.js", "React.js", "TypeScript", "TailwindCSS", "Framer Motion", "GSAP"],
+      link: "https://arpita-wedding.vercel.app/",
+      thumbnail: "/assets/projects/arpita-wedding.jpg",
+    },
+    {
       title: "Government Services Platform",
       status: "Completed",
       description:
